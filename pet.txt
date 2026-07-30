@@ -1,0 +1,4 @@
+1|wang|20.3|female|Husky|no
+2|XIAOBAI|12.0|male|Husky|no
+3|XIAOHEI|9.2|male|Husky|no
+4|Bark|4.0|female|HUSKY|no
