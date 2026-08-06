@@ -76,3 +76,25 @@ Users can select pets, services and available time slots for appointments.
 ### Payment Processing
 The system supports service payment confirmation and voucher application.
 ![Payment](screenshots/payment.png)
+
+---
+
+# 👨‍💻 Developer
+
+**Lai Chun Hei**
+**Chan Wei Wei**
+
+Software Engineering Student
+Universiti Tunku Abdul Rahman (UTAR)
+
+GitHub:
+[https://github.com/chunhei-lai](https://github.com/chunhei-lai)
+[https://github.com/chan-wei-wei](https://github.com/chan-wei-wei)
+
+---
+
+# 📄 License
+
+This project was developed for educational and portfolio purposes.
+
+---
