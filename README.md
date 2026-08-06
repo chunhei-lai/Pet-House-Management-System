@@ -82,6 +82,7 @@ The system supports service payment confirmation and voucher application.
 # 👨‍💻 Developer
 
 **Lai Chun Hei**
+
 **Chan Wei Wei**
 
 Software Engineering Student
@@ -90,6 +91,7 @@ Universiti Tunku Abdul Rahman (UTAR)
 GitHub:
 [https://github.com/chunhei-lai](https://github.com/chunhei-lai)
 
+Github:
 [https://github.com/chan-wei-wei](https://github.com/chan-wei-wei)
 
 ---
